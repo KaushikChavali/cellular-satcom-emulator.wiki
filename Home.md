@@ -2,6 +2,8 @@
 
 Welcome to the cellular-satcom-emulator wiki!
 
+The wiki introduces the network emulator, provides a recipe to clone the testbed, and run network measurements.
+
 *Work in progress*
 
 **Table of content**
